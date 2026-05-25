@@ -1,0 +1,28 @@
+# Local orchestration/session state
+.omx/
+
+# Handoff and learning scratch artifacts
+HANDOFF_AI_ENGINEER_PROJECTS.md
+PROJECT_1_REPOPILOT_SPEC.md
+REPOPILOT_DATA_MODEL.md
+repopilot_data_flow.html
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Editor/OS noise
+.~lock.*
+.DS_Store
