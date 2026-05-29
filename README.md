@@ -15,7 +15,7 @@ RepoPilot is a small FastAPI coding assistant for understanding unfamiliar repos
 Install dependencies:
 
 ```bash
-cd /home/qyper/Desktop/Nobara-VsCode/main/extensions/rag/repopilot
+cd /home/qyper/Desktop/Nobara-VsCode/main/extensions/rag
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

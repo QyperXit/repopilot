@@ -26,3 +26,6 @@ venv/
 # Editor/OS noise
 .~lock.*
 .DS_Store
+
+# Pi local agent/session state
+.pi/
